@@ -211,18 +211,23 @@ def check_volume_above_average(current_volume, bars):
 # LIQUIDITY CALCULATIONS
 # ═══════════════════════════════════════════════════════════════
 
-def calculate_liquidity_tier(adv7):
+def calculate_liquidity_tier(adv7, asset_class=None):
     """
     Determine liquidity tier based on 7-day average daily volume.
     
     Returns:
         (emoji, label, adv7) or None if below threshold
     """
+    # Use lower threshold for crypto (Binance.US has lower volume)
+    min_threshold = config.LIQUIDITY_LOW_THRESHOLD
+    if asset_class == "crypto":
+        min_threshold = getattr(config, 'CRYPTO_LIQUIDITY_LOW_THRESHOLD', config.LIQUIDITY_LOW_THRESHOLD)
+    
     if adv7 >= config.LIQUIDITY_HIGH_THRESHOLD:
         return ("🟢", "High", adv7)
     elif adv7 >= config.LIQUIDITY_MEDIUM_THRESHOLD:
         return ("🟡", "Medium", adv7)
-    elif adv7 >= config.LIQUIDITY_LOW_THRESHOLD:
+    elif adv7 >= min_threshold:
         return ("🟠", "Low", adv7)
     else:
         return None  # Filter out
@@ -249,7 +254,8 @@ def analyze_asset(asset):
         return None
     
     # Check liquidity first (filter early)
-    liquidity = calculate_liquidity_tier(volume_24h)
+    asset_class = asset.get("asset_class")
+    liquidity = calculate_liquidity_tier(volume_24h, asset_class)
     if liquidity is None:
         return None  # Below minimum threshold
     

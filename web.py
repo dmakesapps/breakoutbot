@@ -5,7 +5,6 @@ Local web server to display scan results.
 """
 
 import json
-from http.server import HTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
 import webbrowser
 
@@ -14,12 +13,6 @@ from utils import format_timestamp, format_price, format_usd
 
 def generate_html(alerts, assets_scanned, duration):
     """Generate HTML page with scan results."""
-    
-    # Group alerts by type
-    breakouts = [a for a in alerts if a["tier_number"] == 0 and a["direction"] == "bullish"]
-    breakdowns = [a for a in alerts if a["tier_number"] == 0 and a["direction"] == "bearish"]
-    bullish = [a for a in alerts if a["tier_number"] > 0 and a["direction"] == "bullish"]
-    bearish = [a for a in alerts if a["tier_number"] > 0 and a["direction"] == "bearish"]
     
     def render_alert(alert):
         symbol = alert["symbol"]
@@ -49,13 +42,21 @@ def generate_html(alerts, assets_scanned, duration):
             for m in alert["momentum_details"]
         ])
         
+        asset_class = alert["asset_class"]
+        momentum_count = alert["momentum_count"]
+        tier = alert["tier_number"]
+        
         return f'''
-        <div class="alert-card {card_class}">
+        <div class="alert-card {card_class}" 
+             data-asset-class="{asset_class}" 
+             data-momentum="{momentum_count}"
+             data-tier="{tier}"
+             data-direction="{alert['direction']}">
             <div class="alert-header">
                 <span class="emoji">{emoji}</span>
                 <span class="label">{label}</span>
                 <span class="symbol">{symbol}</span>
-                <span class="asset-class">{alert["asset_class"]}</span>
+                <span class="asset-class-badge">{asset_class}</span>
             </div>
             <div class="alert-body">
                 <div class="price-info">
@@ -70,24 +71,20 @@ def generate_html(alerts, assets_scanned, duration):
                 </div>
                 <div class="momentum">
                     {momentum_html}
-                    <div class="momentum-score">Momentum: {alert["momentum_count"]}/4</div>
+                    <div class="momentum-score">Momentum: {momentum_count}/4</div>
                 </div>
             </div>
         </div>
         '''
     
-    def render_section(title, emoji, alerts_list, section_id):
-        if not alerts_list:
-            return ""
-        cards = "".join([render_alert(a) for a in alerts_list])
-        return f'''
-        <section id="{section_id}">
-            <h2>{emoji} {title} <span class="count">({len(alerts_list)})</span></h2>
-            <div class="alerts-grid">
-                {cards}
-            </div>
-        </section>
-        '''
+    # Render all alerts
+    all_cards = "".join([render_alert(a) for a in alerts])
+    
+    # Count by asset class
+    crypto_count = len([a for a in alerts if a["asset_class"] == "crypto"])
+    stock_count = len([a for a in alerts if a["asset_class"] == "stock"])
+    commodity_count = len([a for a in alerts if a["asset_class"] == "commodity"])
+    forex_count = len([a for a in alerts if a["asset_class"] == "forex"])
     
     html = f'''<!DOCTYPE html>
 <html lang="en">
@@ -115,6 +112,7 @@ def generate_html(alerts, assets_scanned, duration):
             --red-dim: #da3633;
             --yellow: #d29922;
             --blue: #58a6ff;
+            --purple: #a371f7;
         }}
         
         body {{
@@ -133,7 +131,7 @@ def generate_html(alerts, assets_scanned, duration):
         
         header {{
             text-align: center;
-            margin-bottom: 3rem;
+            margin-bottom: 2rem;
             padding-bottom: 2rem;
             border-bottom: 1px solid var(--border);
         }}
@@ -169,23 +167,112 @@ def generate_html(alerts, assets_scanned, duration):
             font-size: 0.9rem;
         }}
         
-        section {{
-            margin-bottom: 3rem;
+        /* Controls */
+        .controls {{
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: flex-start;
         }}
         
-        h2 {{
-            font-size: 1.5rem;
-            margin-bottom: 1.5rem;
-            padding-bottom: 0.5rem;
-            border-bottom: 1px solid var(--border);
+        .control-group {{
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
         }}
         
-        h2 .count {{
+        .control-group h3 {{
+            font-size: 0.85rem;
             color: var(--text-secondary);
-            font-weight: normal;
-            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
         }}
         
+        .filter-options {{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }}
+        
+        .filter-btn {{
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 0.9rem;
+        }}
+        
+        .filter-btn:hover {{
+            border-color: var(--text-secondary);
+        }}
+        
+        .filter-btn.active {{
+            background: var(--blue);
+            border-color: var(--blue);
+            color: white;
+        }}
+        
+        .filter-btn .count {{
+            background: rgba(255,255,255,0.2);
+            padding: 0.1rem 0.4rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }}
+        
+        .filter-btn.active .count {{
+            background: rgba(255,255,255,0.3);
+        }}
+        
+        .sort-options {{
+            display: flex;
+            gap: 0.5rem;
+        }}
+        
+        .sort-btn {{
+            padding: 0.5rem 1rem;
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 0.9rem;
+        }}
+        
+        .sort-btn:hover {{
+            border-color: var(--text-secondary);
+        }}
+        
+        .sort-btn.active {{
+            background: var(--purple);
+            border-color: var(--purple);
+            color: white;
+        }}
+        
+        .results-count {{
+            margin-left: auto;
+            align-self: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }}
+        
+        .results-count span {{
+            color: var(--blue);
+            font-weight: bold;
+        }}
+        
+        /* Grid */
         .alerts-grid {{
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
@@ -197,7 +284,11 @@ def generate_html(alerts, assets_scanned, duration):
             border: 1px solid var(--border);
             border-radius: 8px;
             overflow: hidden;
-            transition: transform 0.2s, border-color 0.2s;
+            transition: transform 0.2s, border-color 0.2s, opacity 0.2s;
+        }}
+        
+        .alert-card.hidden {{
+            display: none;
         }}
         
         .alert-card:hover {{
@@ -236,12 +327,13 @@ def generate_html(alerts, assets_scanned, duration):
             margin-left: auto;
         }}
         
-        .alert-header .asset-class {{
+        .alert-header .asset-class-badge {{
             font-size: 0.75rem;
             color: var(--text-secondary);
             background: var(--bg-dark);
             padding: 0.2rem 0.5rem;
             border-radius: 4px;
+            text-transform: uppercase;
         }}
         
         .alert-body {{
@@ -341,17 +433,124 @@ def generate_html(alerts, assets_scanned, duration):
             </div>
         </header>
         
-        {render_section("Breakouts — Above ATH", "🚀", breakouts, "breakouts")}
-        {render_section("Breakdowns — Below ATL", "💥", breakdowns, "breakdowns")}
-        {render_section("Approaching ATH", "🔥", bullish, "bullish")}
-        {render_section("Approaching ATL", "⚠️", bearish, "bearish")}
+        <div class="controls">
+            <div class="control-group">
+                <h3>Filter by Asset</h3>
+                <div class="filter-options">
+                    <button class="filter-btn active" data-filter="crypto">
+                        🪙 Crypto <span class="count">{crypto_count}</span>
+                    </button>
+                    <button class="filter-btn active" data-filter="stock">
+                        📈 Stocks <span class="count">{stock_count}</span>
+                    </button>
+                    <button class="filter-btn active" data-filter="commodity">
+                        🛢️ Commodities <span class="count">{commodity_count}</span>
+                    </button>
+                    <button class="filter-btn active" data-filter="forex">
+                        💱 Forex <span class="count">{forex_count}</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="control-group">
+                <h3>Sort by</h3>
+                <div class="sort-options">
+                    <button class="sort-btn active" data-sort="momentum">Momentum (4→0)</button>
+                    <button class="sort-btn" data-sort="proximity">Proximity</button>
+                </div>
+            </div>
+            
+            <div class="results-count">
+                Showing <span id="visible-count">{len(alerts)}</span> of {len(alerts)} alerts
+            </div>
+        </div>
         
-        {"<div class='empty-state'><div class='emoji'>📊</div><p>No assets near ATH/ATL thresholds.</p></div>" if not alerts else ""}
+        <div class="alerts-grid" id="alerts-grid">
+            {all_cards if alerts else "<div class='empty-state'><div class='emoji'>📊</div><p>No assets near ATH/ATL thresholds.</p></div>"}
+        </div>
         
         <footer>
             <p>Breakout Bot — Scan completed successfully ✅</p>
         </footer>
     </div>
+    
+    <script>
+        // State
+        const activeFilters = new Set(['crypto', 'stock', 'commodity', 'forex']);
+        let currentSort = 'momentum';
+        
+        // Elements
+        const grid = document.getElementById('alerts-grid');
+        const cards = Array.from(document.querySelectorAll('.alert-card'));
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const sortBtns = document.querySelectorAll('.sort-btn');
+        const visibleCount = document.getElementById('visible-count');
+        
+        // Filter logic
+        function applyFilters() {{
+            let visible = 0;
+            cards.forEach(card => {{
+                const assetClass = card.dataset.assetClass;
+                if (activeFilters.has(assetClass)) {{
+                    card.classList.remove('hidden');
+                    visible++;
+                }} else {{
+                    card.classList.add('hidden');
+                }}
+            }});
+            visibleCount.textContent = visible;
+        }}
+        
+        // Sort logic
+        function applySort() {{
+            const sortedCards = [...cards].sort((a, b) => {{
+                if (currentSort === 'momentum') {{
+                    // Sort by momentum descending (4 -> 0)
+                    const momentumDiff = parseInt(b.dataset.momentum) - parseInt(a.dataset.momentum);
+                    if (momentumDiff !== 0) return momentumDiff;
+                    // Then by tier (0 = breakout first)
+                    return parseInt(a.dataset.tier) - parseInt(b.dataset.tier);
+                }} else {{
+                    // Sort by proximity (tier 0 first, then 1, 2, 3)
+                    const tierDiff = parseInt(a.dataset.tier) - parseInt(b.dataset.tier);
+                    if (tierDiff !== 0) return tierDiff;
+                    // Then by momentum
+                    return parseInt(b.dataset.momentum) - parseInt(a.dataset.momentum);
+                }}
+            }});
+            
+            sortedCards.forEach(card => grid.appendChild(card));
+        }}
+        
+        // Event listeners
+        filterBtns.forEach(btn => {{
+            btn.addEventListener('click', () => {{
+                const filter = btn.dataset.filter;
+                
+                if (activeFilters.has(filter)) {{
+                    activeFilters.delete(filter);
+                    btn.classList.remove('active');
+                }} else {{
+                    activeFilters.add(filter);
+                    btn.classList.add('active');
+                }}
+                
+                applyFilters();
+            }});
+        }});
+        
+        sortBtns.forEach(btn => {{
+            btn.addEventListener('click', () => {{
+                sortBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                currentSort = btn.dataset.sort;
+                applySort();
+            }});
+        }});
+        
+        // Initial sort
+        applySort();
+    </script>
 </body>
 </html>'''
     
@@ -370,4 +569,3 @@ def save_and_open_results(alerts, assets_scanned, duration):
     webbrowser.open(f"file://{output_path.absolute()}")
     
     return output_path
-
