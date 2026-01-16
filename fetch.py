@@ -240,6 +240,7 @@ def _fetch_alpaca_bars(symbol, days=365*5):
         "end": end.strftime("%Y-%m-%d"),
         "timeframe": "1Day",
         "limit": 10000,
+        "feed": "iex",  # Use IEX feed for free tier
     }
     
     response = requests.get(data_url, headers=_alpaca_headers(), params=params, timeout=30)
@@ -254,6 +255,39 @@ def _fetch_alpaca_bars(symbol, days=365*5):
         return None
     
     return bars
+
+
+def _fetch_alpaca_bars_batch(symbols, days=30):
+    """Fetch recent bars for multiple symbols (for momentum calculation)."""
+    data_url = "https://data.alpaca.markets/v2/stocks/bars"
+    
+    end = datetime.now()
+    start = end - timedelta(days=days)
+    
+    all_bars = {}
+    batch_size = 50  # Alpaca allows multiple symbols per request
+    
+    for i in range(0, len(symbols), batch_size):
+        batch = symbols[i:i + batch_size]
+        params = {
+            "symbols": ",".join(batch),
+            "start": start.strftime("%Y-%m-%d"),
+            "end": end.strftime("%Y-%m-%d"),
+            "timeframe": "1Day",
+            "limit": 1000,
+            "feed": "iex",  # Use IEX feed for free tier
+        }
+        
+        response = requests.get(data_url, headers=_alpaca_headers(), params=params, timeout=30)
+        
+        if response.status_code == 200:
+            data = response.json()
+            bars_data = data.get("bars", {})
+            all_bars.update(bars_data)
+        
+        time.sleep(0.3)
+    
+    return all_bars
 
 
 def fetch_stocks(cached_ath_atl=None):
@@ -275,32 +309,56 @@ def fetch_stocks(cached_ath_atl=None):
     cached_ath_atl = cached_ath_atl or {}
     all_stocks = []
     need_history = []
+    cached_symbols = []
     
-    # First pass: use cached ATH/ATL where available
+    # First pass: identify cached vs uncached symbols
     for symbol, snapshot in snapshots.items():
         if symbol in cached_ath_atl:
             cache = cached_ath_atl[symbol]
-            try:
-                current_price = snapshot.get("latestTrade", {}).get("p")
-                daily_bar = snapshot.get("dailyBar", {})
-                
-                if current_price and cache.get("ath") and cache.get("atl"):
-                    all_stocks.append({
-                        "symbol": symbol,
-                        "name": symbol,
-                        "asset_class": "stock",
-                        "current_price": current_price,
-                        "ath": cache["ath"],
-                        "ath_date": cache.get("ath_date"),
-                        "atl": cache["atl"],
-                        "atl_date": cache.get("atl_date"),
-                        "volume_24h": daily_bar.get("v", 0) * current_price if daily_bar.get("v") else 0,
-                        "price_change_24h": 0,
-                        "bars": None,
-                    })
-            except (KeyError, TypeError):
+            if cache.get("ath") and cache.get("atl"):
+                cached_symbols.append(symbol)
+            else:
                 need_history.append(symbol)
         else:
+            need_history.append(symbol)
+    
+    # Fetch recent bars for cached symbols (for momentum calculation)
+    log(f"   Fetching recent bars for {len(cached_symbols):,} cached symbols...")
+    cached_bars = _fetch_alpaca_bars_batch(cached_symbols, days=45)
+    
+    # Process cached symbols with their bars
+    for symbol in cached_symbols:
+        cache = cached_ath_atl[symbol]
+        snapshot = snapshots.get(symbol, {})
+        
+        try:
+            current_price = snapshot.get("latestTrade", {}).get("p")
+            daily_bar = snapshot.get("dailyBar", {})
+            bars_list = cached_bars.get(symbol, [])
+            
+            if current_price:
+                # Convert bars to our format
+                bars = None
+                if bars_list and len(bars_list) > 0:
+                    bars = [
+                        {"h": b["h"], "l": b["l"], "c": b["c"], "v": b["v"]}
+                        for b in bars_list[-30:]
+                    ]
+                
+                all_stocks.append({
+                    "symbol": symbol,
+                    "name": symbol,
+                    "asset_class": "stock",
+                    "current_price": current_price,
+                    "ath": cache["ath"],
+                    "ath_date": cache.get("ath_date"),
+                    "atl": cache["atl"],
+                    "atl_date": cache.get("atl_date"),
+                    "volume_24h": daily_bar.get("v", 0) * current_price if daily_bar.get("v") else 0,
+                    "price_change_24h": 0,
+                    "bars": bars,
+                })
+        except (KeyError, TypeError):
             need_history.append(symbol)
     
     # Second pass: fetch historical bars for uncached symbols
