@@ -1,0 +1,4648 @@
+{
+  "_meta": {
+    "date": "2026-01-16"
+  },
+  "assets": {
+    "BTC": {
+      "ath": 138070.0,
+      "atl": 24817.35,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ETH": {
+      "ath": 4954.75,
+      "atl": 1386.53,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ZEC": {
+      "ath": 2355.0,
+      "atl": 15.38,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "XRP": {
+      "ath": 3.6616,
+      "atl": 0.1735,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "DASH": {
+      "ath": 149.99,
+      "atl": 15.0,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "SOL": {
+      "ath": 294.94,
+      "atl": 12.02,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "BNB": {
+      "ath": 1374.13,
+      "atl": 202.2,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "USDC": {
+      "ath": 1.409,
+      "atl": 0.8,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "PEPE": {
+      "ath": 9.999e-05,
+      "atl": 3.65e-06,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ONDO": {
+      "ath": 99.9999,
+      "atl": 0.3516,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "PAXG": {
+      "ath": 4835.83,
+      "atl": 1720.0,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "DOGE": {
+      "ath": 0.48327,
+      "atl": 0.055,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "LTC": {
+      "ath": 146.99,
+      "atl": 42.8,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ICP": {
+      "ath": 24.6,
+      "atl": 0.04,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "HYPE": {
+      "ath": 61.99,
+      "atl": 21.38,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ADA": {
+      "ath": 1.3251,
+      "atl": 0.235,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "XLM": {
+      "ath": 0.637,
+      "atl": 0.075,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "LINK": {
+      "ath": 31.0,
+      "atl": 4.966,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "SHIB": {
+      "ath": 4.55e-05,
+      "atl": 6.1e-06,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "BCH": {
+      "ath": 714.0,
+      "atl": 25.13,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ZEN": {
+      "ath": 46.99,
+      "atl": 2.0,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "TFUEL": {
+      "ath": 0.283,
+      "atl": 0.01502,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "VET": {
+      "ath": 0.07871,
+      "atl": 0.00959,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "PUMP": {
+      "ath": 0.999999,
+      "atl": 0.001657,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "PURR": {
+      "ath": 0.4,
+      "atl": 0.02,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "POL": {
+      "ath": 0.513,
+      "atl": 0.0909,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "TRUMP": {
+      "ath": 74.99,
+      "atl": 4.0,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "OP": {
+      "ath": 4.86,
+      "atl": 0.252,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "SUI": {
+      "ath": 5.3532,
+      "atl": 0.1,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "HBAR": {
+      "ath": 0.401,
+      "atl": 0.0383,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "FIL": {
+      "ath": 12.613,
+      "atl": 1.125,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "FLOKI": {
+      "ath": 0.000349,
+      "atl": 1.5e-05,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "DUSK": {
+      "ath": 0.225,
+      "atl": 0.0375,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "VTHO": {
+      "ath": 0.0095,
+      "atl": 0.0003,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "UNI": {
+      "ath": 19.449,
+      "atl": 2.5,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "AVAX": {
+      "ath": 65.1,
+      "atl": 8.63,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "AVNT": {
+      "ath": 0.8377,
+      "atl": 0.2331,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "DOT": {
+      "ath": 11.891,
+      "atl": 1.65,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "RENDER": {
+      "ath": 11.78,
+      "atl": 1.183,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ONE": {
+      "ath": 0.04846,
+      "atl": 0.00324,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "FET": {
+      "ath": 3.4785,
+      "atl": 0.1597,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "XDC": {
+      "ath": 0.1,
+      "atl": 0.043324,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "APE": {
+      "ath": 4.159,
+      "atl": 0.129,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "GALA": {
+      "ath": 0.09,
+      "atl": 0.0053,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "IOTA": {
+      "ath": 0.6182,
+      "atl": 0.0797,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ATOM": {
+      "ath": 14.539,
+      "atl": 1.829,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "RLC": {
+      "ath": 4.783,
+      "atl": 0.31,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "CHZ": {
+      "ath": 0.16877,
+      "atl": 0.025,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "AAVE": {
+      "ath": 399.95,
+      "atl": 46.9,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ALGO": {
+      "ath": 0.6138,
+      "atl": 0.0875,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ASTER": {
+      "ath": 3.924,
+      "atl": 0.663,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "SKY": {
+      "ath": 0.077406,
+      "atl": 0.04,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "BAT": {
+      "ath": 0.3828,
+      "atl": 0.037,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "DGB": {
+      "ath": 0.0404,
+      "atl": 0.003,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "WLFI": {
+      "ath": 0.1939,
+      "atl": 0.1085,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "XNO": {
+      "ath": 2.46,
+      "atl": 0.3,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "S": {
+      "ath": 0.7369,
+      "atl": 0.0605,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "APT": {
+      "ath": 19.3505,
+      "atl": 1.0,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "SEI": {
+      "ath": 0.3333,
+      "atl": 0.085,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "NEAR": {
+      "ath": 9.008,
+      "atl": 0.969,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "BRETT": {
+      "ath": 0.22,
+      "atl": 0.0121,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "BONK": {
+      "ath": 0.2,
+      "atl": 3e-06,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "PENGU": {
+      "ath": 0.0495,
+      "atl": 0.003753,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "CRV": {
+      "ath": 1.3363,
+      "atl": 0.1936,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "CAKE": {
+      "ath": 6.399,
+      "atl": 1.774,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "PROM": {
+      "ath": 30.0,
+      "atl": 1.201,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ZIL": {
+      "ath": 0.05859,
+      "atl": 0.00402,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "XEC": {
+      "ath": 0.009874,
+      "atl": 6.03e-06,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "NEO": {
+      "ath": 26.45,
+      "atl": 1.25,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "VIRTUAL": {
+      "ath": 2.6576,
+      "atl": 0.5276,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "LPT": {
+      "ath": 27.061,
+      "atl": 2.07,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "THETA": {
+      "ath": 3.8,
+      "atl": 0.255,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "KAVA": {
+      "ath": 1.835,
+      "atl": 0.0601,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "QNT": {
+      "ath": 502.0,
+      "atl": 50.2,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "RVN": {
+      "ath": 0.061,
+      "atl": 0.00583,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ZRX": {
+      "ath": 1.4396,
+      "atl": 0.1114,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ARB": {
+      "ath": 4.0,
+      "atl": 0.1707,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "TIA": {
+      "ath": 1.158,
+      "atl": 0.4321,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "AUDIO": {
+      "ath": 0.39,
+      "atl": 0.025,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "MANA": {
+      "ath": 0.855,
+      "atl": 0.1138,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "FLOW": {
+      "ath": 1.7,
+      "atl": 0.07,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "1000MOG": {
+      "ath": 0.002,
+      "atl": 0.0001,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ROSE": {
+      "ath": 0.25,
+      "atl": 0.009,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "GRT": {
+      "ath": 0.4882,
+      "atl": 0.0317,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ETC": {
+      "ath": 40.0,
+      "atl": 11.27,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "XTZ": {
+      "ath": 1.9,
+      "atl": 0.4219,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ACH": {
+      "ath": 0.05809,
+      "atl": 0.00729,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "A": {
+      "ath": 0.503,
+      "atl": 0.09,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ONT": {
+      "ath": 0.55,
+      "atl": 0.0505,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ENA": {
+      "ath": 0.8735,
+      "atl": 0.1933,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ICX": {
+      "ath": 0.4041,
+      "atl": 0.0411,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "LSK": {
+      "ath": 3.2,
+      "atl": 0.155,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "LDO": {
+      "ath": 4.026,
+      "atl": 0.5,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "WIF": {
+      "ath": 15.0,
+      "atl": 0.26,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "EGLD": {
+      "ath": 78.01,
+      "atl": 5.02,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "TWT": {
+      "ath": 4.1191,
+      "atl": 0.82,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "POLYX": {
+      "ath": 0.75,
+      "atl": 0.0206,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "GIGA": {
+      "ath": 0.014999,
+      "atl": 0.003406,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "SNX": {
+      "ath": 5.305,
+      "atl": 0.013,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "IMX": {
+      "ath": 3.7303,
+      "atl": 0.201,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "QTUM": {
+      "ath": 6.322,
+      "atl": 0.537,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "WLD": {
+      "ath": 99.999,
+      "atl": 0.411,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "AXS": {
+      "ath": 13.466,
+      "atl": 0.5,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "1INCH": {
+      "ath": 0.7017,
+      "atl": 0.0526,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "COMP": {
+      "ath": 138.3,
+      "atl": 20.0,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ANIME": {
+      "ath": 0.032,
+      "atl": 0.00432,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "TRAC": {
+      "ath": 1.54,
+      "atl": 0.12,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "MEW": {
+      "ath": 0.003351,
+      "atl": 0.0008,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "KAITO": {
+      "ath": 2.4178,
+      "atl": 0.321,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "DAI": {
+      "ath": 1.1974,
+      "atl": 0.6616,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "SPX": {
+      "ath": 2.4,
+      "atl": 0.4202,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "NOBODY": {
+      "ath": 0.0999,
+      "atl": 0.002965,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ENS": {
+      "ath": 50.01,
+      "atl": 2.31,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "EIGEN": {
+      "ath": 3.629,
+      "atl": 0.34,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "BLUR": {
+      "ath": 2.995,
+      "atl": 0.024,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "FARTCOIN": {
+      "ath": 1.7359,
+      "atl": 0.2,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "YFI": {
+      "ath": 15866.0,
+      "atl": 2107.0,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ENJ": {
+      "ath": 0.72,
+      "atl": 0.02007,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "OCEAN": {
+      "ath": 2.215,
+      "atl": 0.0753,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "CELO": {
+      "ath": 1.81,
+      "atl": 0.1003,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "REEF": {
+      "ath": 0.015,
+      "atl": 9e-05,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "JUP": {
+      "ath": 0.826,
+      "atl": 0.15,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ASTR": {
+      "ath": 0.197,
+      "atl": 0.0003,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "CELR": {
+      "ath": 0.04,
+      "atl": 0.003006,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "BOSON": {
+      "ath": 0.9358,
+      "atl": 0.0251,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "1000REKT": {
+      "ath": 0.0035,
+      "atl": 4e-08,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "SAND": {
+      "ath": 1.062,
+      "atl": 0.088,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "LTO": {
+      "ath": 0.3166,
+      "atl": 0.0012,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "KSM": {
+      "ath": 64.51,
+      "atl": 6.0,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "RAD": {
+      "ath": 6.248,
+      "atl": 0.254,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "GAS": {
+      "ath": 2.7,
+      "atl": 1.0,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "KNC": {
+      "ath": 1.1367,
+      "atl": 0.2119,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "SUSHI": {
+      "ath": 2.819,
+      "atl": 0.19,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "FLUX": {
+      "ath": 1.75,
+      "atl": 0.0814,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "PNUT": {
+      "ath": 88.5,
+      "atl": 0.0661,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "TOSHI": {
+      "ath": 0.99999999,
+      "atl": 0.00015261,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "GLM": {
+      "ath": 0.7809,
+      "atl": 0.1007,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "DIA": {
+      "ath": 2.062,
+      "atl": 0.113,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "WAXP": {
+      "ath": 0.12334,
+      "atl": 0.006,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "A2Z": {
+      "ath": 0.006781,
+      "atl": 0.001204,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "MOODENG": {
+      "ath": 0.2386,
+      "atl": 0.03,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "BAND": {
+      "ath": 2.86,
+      "atl": 0.28,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "VOXEL": {
+      "ath": 0.4317,
+      "atl": 0.0116,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "API3": {
+      "ath": 4.974,
+      "atl": 0.24,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "NEIRO": {
+      "ath": 0.74189,
+      "atl": 6e-05,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "ONG": {
+      "ath": 2.0899,
+      "atl": 0.04,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "T": {
+      "ath": 0.06499,
+      "atl": 0.00355,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "FORT": {
+      "ath": 0.449,
+      "atl": 0.0151,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "crypto"
+    },
+    "JHCB": {
+      "ath": 26.23,
+      "atl": 19.4,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JOJO": {
+      "ath": 21.47,
+      "atl": 13.55,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTA.PRA": {
+      "ath": 97.49,
+      "atl": 51.96,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JMST": {
+      "ath": 51.15,
+      "atl": 50.21,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JG": {
+      "ath": 20.94,
+      "atl": 0.1001,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JFB": {
+      "ath": 23,
+      "atl": 3.39,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JOBX": {
+      "ath": 50.075,
+      "atl": 16.44,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JLS": {
+      "ath": 21.82,
+      "atl": 15.4,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGNCP": {
+      "ath": 25.71,
+      "atl": 16.79,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JNUG": {
+      "ath": 265.2,
+      "atl": 20.45,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JANZ": {
+      "ath": 40.255,
+      "atl": 23.57,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTA.PRB": {
+      "ath": 117.75,
+      "atl": 63.22,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JCPI": {
+      "ath": 52,
+      "atl": 44.5,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHCR": {
+      "ath": 25.9,
+      "atl": 24.55,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHAI": {
+      "ath": 29.01,
+      "atl": 24.62,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JFBR": {
+      "ath": 8.4,
+      "atl": 0.1701,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JEDI": {
+      "ath": 29.77,
+      "atl": 21.91,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JIVE": {
+      "ath": 83.88,
+      "atl": 5.25,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JOET": {
+      "ath": 43.49,
+      "atl": 24.2016,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPAN": {
+      "ath": 38.26,
+      "atl": 23.1187,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTEX": {
+      "ath": 51.3033,
+      "atl": 15.11,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CSSD": {
+      "ath": 25.245,
+      "atl": 24.98,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTO.PRA": {
+      "ath": 27.77,
+      "atl": 17.2,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JENA.U": {
+      "ath": 10.75,
+      "atl": 10.09,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHMD": {
+      "ath": 42.85,
+      "atl": 23.57,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JENA": {
+      "ath": 10.5,
+      "atl": 10.02,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHMU": {
+      "ath": 39.42,
+      "atl": 24.68,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTBB": {
+      "ath": 25.83,
+      "atl": 7.33,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JOF": {
+      "ath": 11.33,
+      "atl": 5.55,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHML": {
+      "ath": 82.28,
+      "atl": 44.55,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JMM": {
+      "ath": 7.71,
+      "atl": 5.29,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JMEE": {
+      "ath": 68.8599,
+      "atl": 44.03,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CSRE": {
+      "ath": 27.34,
+      "atl": 22.22,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JFLI": {
+      "ath": 51.87,
+      "atl": 42.542,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JOYT": {
+      "ath": 55.62,
+      "atl": 49.4374,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHMB": {
+      "ath": 25.08,
+      "atl": 20.1999,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JMHI": {
+      "ath": 51.5,
+      "atl": 45.945,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTKB": {
+      "ath": 28.7,
+      "atl": 2.37,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JDOC": {
+      "ath": 63.4925,
+      "atl": 47.67,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JFU": {
+      "ath": 9.48,
+      "atl": 0.16,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JBK": {
+      "ath": 33.85,
+      "atl": 23.25,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JETD": {
+      "ath": 46.49,
+      "atl": 3.96,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHS": {
+      "ath": 17.59,
+      "atl": 9.76,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHLN": {
+      "ath": 25.12,
+      "atl": 24.84,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHMM": {
+      "ath": 69.425,
+      "atl": 41.96,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JCTC": {
+      "ath": 13.7399,
+      "atl": 2.02,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JBND": {
+      "ath": 55.785,
+      "atl": 49.0247,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JEMA": {
+      "ath": 55.52,
+      "atl": 30.44,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JDVL": {
+      "ath": 28.38,
+      "atl": 24.8409,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHID": {
+      "ath": 39.384,
+      "atl": 24.8502,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTW": {
+      "ath": 4.88,
+      "atl": 1.71,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHEM": {
+      "ath": 34.73,
+      "atl": 20.97,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JENA.RT": {
+      "ath": 0.4,
+      "atl": 0.1601,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JANU": {
+      "ath": 29.1,
+      "atl": 22.75,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JGRW": {
+      "ath": 27.6,
+      "atl": 22.86,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHCP": {
+      "ath": 25.95,
+      "atl": 24.355,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JACK": {
+      "ath": 124.53,
+      "atl": 13.9932,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JAVA": {
+      "ath": 75.02,
+      "atl": 45.7338,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JOBY.WS": {
+      "ath": 9.75,
+      "atl": 0.37,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTDD": {
+      "ath": 26.87,
+      "atl": 8,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JEM": {
+      "ath": 7.9,
+      "atl": 0.1673,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JMOM": {
+      "ath": 70.9463,
+      "atl": 34.37,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JANT": {
+      "ath": 41.75,
+      "atl": 23.12,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JMID": {
+      "ath": 30.6321,
+      "atl": 22.17,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JIG": {
+      "ath": 83.235,
+      "atl": 45.06,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JETS": {
+      "ath": 29.59,
+      "atl": 14.69,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JEMB": {
+      "ath": 58.76,
+      "atl": 47,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JDVI": {
+      "ath": 36.6469,
+      "atl": 24.4007,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JFBRW": {
+      "ath": 0.501501,
+      "atl": 0.0111,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHDV": {
+      "ath": 40.9938,
+      "atl": 24.2591,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JDST": {
+      "ath": 40.61,
+      "atl": 2.0101,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JGH": {
+      "ath": 16.38,
+      "atl": 10.3612,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JDZG": {
+      "ath": 15.0799,
+      "atl": 0.2011,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPEM": {
+      "ath": 63.26,
+      "atl": 44.38,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JAPN": {
+      "ath": 30.25,
+      "atl": 25,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHAC": {
+      "ath": 15.761,
+      "atl": 10.3399,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHSC": {
+      "ath": 45.22,
+      "atl": 27.8302,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHPI": {
+      "ath": 25.4,
+      "atl": 19.86,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JCE": {
+      "ath": 18.6,
+      "atl": 11.64,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JGLO": {
+      "ath": 69.39,
+      "atl": 45.264,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JETU": {
+      "ath": 35.8,
+      "atl": 10.45,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JLQD": {
+      "ath": 50.32,
+      "atl": 38.0567,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTEF": {
+      "ath": 69.818,
+      "atl": 49.95,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTOR": {
+      "ath": 49,
+      "atl": 0.5506,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JMMF": {
+      "ath": 100.26,
+      "atl": 99.97,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JIRE": {
+      "ath": 77.785,
+      "atl": 42.73,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JHHY": {
+      "ath": 26.33,
+      "atl": 24.358,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JNEU": {
+      "ath": 30.9049,
+      "atl": 24.26,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JIII": {
+      "ath": 51.64,
+      "atl": 48.61,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGNCO": {
+      "ath": 26.57,
+      "atl": 17.5613,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "TRTY": {
+      "ath": 29.68,
+      "atl": 23.51,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTEC": {
+      "ath": 63.72,
+      "atl": 5.18,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JMSI": {
+      "ath": 51.355,
+      "atl": 47.3879,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JCHI": {
+      "ath": 60.65,
+      "atl": 35.0738,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CTAP": {
+      "ath": 27.1,
+      "atl": 24.8,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JLHL": {
+      "ath": 6.3,
+      "atl": 2.7,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JELD": {
+      "ath": 31.47,
+      "atl": 1.7,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JL": {
+      "ath": 29.95,
+      "atl": 0.233,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGNCL": {
+      "ath": 26.59,
+      "atl": 19.0519,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGMH": {
+      "ath": 26.5,
+      "atl": 0.0218,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPME": {
+      "ath": 113.96,
+      "atl": 74.9481,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGM.PRD": {
+      "ath": 28.45,
+      "atl": 20.18,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JWEL": {
+      "ath": 25.78,
+      "atl": 0.17,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JUNM": {
+      "ath": 34.3594,
+      "atl": 30.35,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CSM": {
+      "ath": 112.376,
+      "atl": 42.1,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPHY": {
+      "ath": 52.47,
+      "atl": 42.12,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JYD": {
+      "ath": 10,
+      "atl": 0.09,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JSPRW": {
+      "ath": 2.24,
+      "atl": 0.016,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JUNP": {
+      "ath": 30.77,
+      "atl": 24.57,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KBDU": {
+      "ath": 41.42,
+      "atl": 22.33,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JULH": {
+      "ath": 25.48,
+      "atl": 23.392,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JTEK": {
+      "ath": 97.86,
+      "atl": 46.5739,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGM.PRH": {
+      "ath": 25.77,
+      "atl": 24.21,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRSH": {
+      "ath": 28.26,
+      "atl": 2.74,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JZXN": {
+      "ath": 49.01,
+      "atl": 0.11,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGNCM": {
+      "ath": 26.5,
+      "atl": 17.31,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JULW": {
+      "ath": 39.35,
+      "atl": 25.39,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "EETH": {
+      "ath": 93.4,
+      "atl": 27.1341,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JUNT": {
+      "ath": 36.6138,
+      "atl": 24.86,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JULZ": {
+      "ath": 47.61,
+      "atl": 29.08,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CSNR": {
+      "ath": 33.53,
+      "atl": 21.315,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRWS": {
+      "ath": 8.4,
+      "atl": 2.35,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JSMD": {
+      "ath": 88.155,
+      "atl": 47.84,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGEM": {
+      "ath": 41.01,
+      "atl": 24.2126,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGD": {
+      "ath": 13.98,
+      "atl": 8.1974,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRTC": {
+      "ath": 37.84,
+      "atl": 24.91,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KBDC": {
+      "ath": 17.99,
+      "atl": 13.06,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KARS": {
+      "ath": 55.85,
+      "atl": 17.441,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JUNW": {
+      "ath": 33.56,
+      "atl": 25.0121,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPMO": {
+      "ath": 22.3,
+      "atl": 13.64,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CSQ": {
+      "ath": 19.89,
+      "atl": 11.98,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JULP": {
+      "ath": 31.0775,
+      "atl": 24.35,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRVO": {
+      "ath": 26.3789,
+      "atl": 0.166,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JULU": {
+      "ath": 30.31,
+      "atl": 21.64,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPIB": {
+      "ath": 53.6,
+      "atl": 43.87,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGIG": {
+      "ath": 25.5599,
+      "atl": 0.3853,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGM.PRE": {
+      "ath": 28.5,
+      "atl": 20.23,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KALA": {
+      "ath": 56.7199,
+      "atl": 0.169,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JRI": {
+      "ath": 16.5,
+      "atl": 9.7,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGGY": {
+      "ath": 53.3933,
+      "atl": 40.6213,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGGA": {
+      "ath": 25.59,
+      "atl": 24.791,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPY": {
+      "ath": 34.44,
+      "atl": 23.47,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JXN.PRA": {
+      "ath": 27.69,
+      "atl": 20.78,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRT": {
+      "ath": 30.4,
+      "atl": 7.07,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JRSH": {
+      "ath": 9.2,
+      "atl": 2.68,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGIX": {
+      "ath": 40.01,
+      "atl": 20.815,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPRE": {
+      "ath": 53.95,
+      "atl": 37.075,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JUNS": {
+      "ath": 19.51,
+      "atl": 0.51,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "FLUD": {
+      "ath": 26.705,
+      "atl": 23.6,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGH": {
+      "ath": 8.25,
+      "atl": 0.52,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGIQ": {
+      "ath": 24.45,
+      "atl": 19.6376,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JULT": {
+      "ath": 45.33,
+      "atl": 25.66,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JXG": {
+      "ath": 12,
+      "atl": 0.2255,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRWL": {
+      "ath": 46.3358,
+      "atl": 15.77,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JULM": {
+      "ath": 33.71,
+      "atl": 30.22,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "EGLE": {
+      "ath": 78.75,
+      "atl": 18.6418,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGMI": {
+      "ath": 75.26,
+      "atl": 23.7,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KBA": {
+      "ath": 53.32,
+      "atl": 18.67,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JSM": {
+      "ath": 25.955,
+      "atl": 16.0617,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JSCP": {
+      "ath": 50.62,
+      "atl": 44.83,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KBONU": {
+      "ath": 10.13,
+      "atl": 10.01,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPSE": {
+      "ath": 54.01,
+      "atl": 34.95,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRWU": {
+      "ath": 35.96,
+      "atl": 4.48,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JSTC": {
+      "ath": 22.42,
+      "atl": 13.2212,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPSV": {
+      "ath": 64.39,
+      "atl": 45.4505,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KBSX": {
+      "ath": 15.48,
+      "atl": 1.26,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRWG": {
+      "ath": 19.63,
+      "atl": 2.42,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JRE": {
+      "ath": 29.02,
+      "atl": 18.89,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JUSA": {
+      "ath": 62.7396,
+      "atl": 41.5167,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CSMD": {
+      "ath": 34.6099,
+      "atl": 22.3,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JUCY": {
+      "ath": 25.47,
+      "atl": 21.52,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JXX": {
+      "ath": 29.205,
+      "atl": 18.75,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JULB": {
+      "ath": 25.87,
+      "atl": 24.818,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGAE": {
+      "ath": 4.31,
+      "atl": 0.325,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KAPR": {
+      "ath": 35.66,
+      "atl": 23.55,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JTAI": {
+      "ath": 17.5,
+      "atl": 0.0375,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JUNZ": {
+      "ath": 33.76,
+      "atl": 22.6038,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JOYY": {
+      "ath": 148.88,
+      "atl": 21.38,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CSAI": {
+      "ath": 52.43,
+      "atl": 0.7775,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KBAB": {
+      "ath": 41.115,
+      "atl": 11.85,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KAT": {
+      "ath": 57,
+      "atl": 52.265,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGM.PRG": {
+      "ath": 26.5,
+      "atl": 17.01,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JSI": {
+      "ath": 53.15,
+      "atl": 49.96,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPM.PRJ": {
+      "ath": 27.621,
+      "atl": 18.86,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JVA": {
+      "ath": 9.93,
+      "atl": 0.67,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KAPA": {
+      "ath": 4,
+      "atl": 0.4,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGM.PRF": {
+      "ath": 27.45,
+      "atl": 17.82,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JQC": {
+      "ath": 6.81,
+      "atl": 4.6,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JSML": {
+      "ath": 78.3099,
+      "atl": 43.07,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KAUG": {
+      "ath": 27.31,
+      "atl": 21.97,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CSR": {
+      "ath": 112.27,
+      "atl": 46.74,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CSAN": {
+      "ath": 21.3,
+      "atl": 3.78,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JULJ": {
+      "ath": 25.35,
+      "atl": 23.87,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JPMB": {
+      "ath": 51.25,
+      "atl": 35.24,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AGM.A": {
+      "ath": 167.5,
+      "atl": 63.92,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CSPF": {
+      "ath": 26.4,
+      "atl": 24.15,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRCD": {
+      "ath": 63.99,
+      "atl": 13.62,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFJK": {
+      "ath": 130.37,
+      "atl": 6.75,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KDK": {
+      "ath": 11.62,
+      "atl": 5.43,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRAQR": {
+      "ath": 0.35,
+      "atl": 0.16,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFRI": {
+      "ath": 16.37,
+      "atl": 4.61,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KBWP": {
+      "ath": 128.7,
+      "atl": 64.6716,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AUNA": {
+      "ath": 10.85,
+      "atl": 4.475,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KIDZW": {
+      "ath": 0.42,
+      "atl": 0.01,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "TNC": {
+      "ath": 124.11,
+      "atl": 54.9023,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KHPI": {
+      "ath": 26.59,
+      "atl": 22.13,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KEMX": {
+      "ath": 39.66,
+      "atl": 22.2,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFRIW": {
+      "ath": 1.7,
+      "atl": 0.1616,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFIF": {
+      "ath": 9.82,
+      "atl": 8.57,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRAQU": {
+      "ath": 10.59,
+      "atl": 10,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFSM": {
+      "ath": 34.8,
+      "atl": 20.5434,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KEY.PRJ": {
+      "ath": 28.04,
+      "atl": 14.2293,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFRU": {
+      "ath": 26.69,
+      "atl": 10.53,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KIO": {
+      "ath": 17.05,
+      "atl": 10.29,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KIM.PRN": {
+      "ath": 62.9,
+      "atl": 52.94,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRE": {
+      "ath": 8.515,
+      "atl": 0.2306,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "UBER": {
+      "ath": 101.99,
+      "atl": 19.895,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KEUA": {
+      "ath": 104.72,
+      "atl": 17.64,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRDT": {
+      "ath": 76.056,
+      "atl": 22.96,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KIE": {
+      "ath": 62.47,
+      "atl": 32,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KIDZ": {
+      "ath": 10.65,
+      "atl": 0.1705,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KEX": {
+      "ath": 132.205,
+      "atl": 47.58,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KGLD": {
+      "ath": 32.68,
+      "atl": 24.55,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "IBIC": {
+      "ath": 26.0782,
+      "atl": 24.8032,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KEAT": {
+      "ath": 31.8062,
+      "atl": 24.09,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "JANB": {
+      "ath": 25.93,
+      "atl": 24.8909,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "VABS": {
+      "ath": 25.35,
+      "atl": 22.745,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KIM.PRM": {
+      "ath": 27.08,
+      "atl": 19.27,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CREVW": {
+      "ath": 0.2,
+      "atl": 0.005,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFK": {
+      "ath": 28.2499,
+      "atl": 12.84,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFMC": {
+      "ath": 36.65,
+      "atl": 20.0215,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "FURY": {
+      "ath": 1.85,
+      "atl": 0.31,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KHYB": {
+      "ath": 39.71,
+      "atl": 22.925,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFGC": {
+      "ath": 28.03,
+      "atl": 18.01,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRCA": {
+      "ath": 33.37,
+      "atl": 2.95,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "MVO": {
+      "ath": 16.41,
+      "atl": 0.9701,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRDU": {
+      "ath": 33.3,
+      "atl": 11.225,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KDEC": {
+      "ath": 26.57,
+      "atl": 20.7,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KGC": {
+      "ath": 34.02,
+      "atl": 3,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KGRN": {
+      "ath": 55.22,
+      "atl": 17.5568,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KEY.PRL": {
+      "ath": 26.1,
+      "atl": 14.7014,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRDF": {
+      "ath": 14.98,
+      "atl": 0.94,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KCHVU": {
+      "ath": 10.75,
+      "atl": 9.99,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFSC": {
+      "ath": 32.218,
+      "atl": 23.24,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRANU": {
+      "ath": 11.11,
+      "atl": 10.04,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRIS": {
+      "ath": 17.49,
+      "atl": 0.38,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRBD": {
+      "ath": 25.645,
+      "atl": 19.76,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRED": {
+      "ath": 107.61,
+      "atl": 17.2618,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFGE": {
+      "ath": 28.9,
+      "atl": 16.11,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFJKR": {
+      "ath": 0.49,
+      "atl": 0.1001,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CREG": {
+      "ath": 14.3899,
+      "atl": 0.18,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFIX": {
+      "ath": 25.5909,
+      "atl": 24.23,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KEY.PRK": {
+      "ath": 28.5399,
+      "atl": 13.9001,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "GRDX": {
+      "ath": 5.84,
+      "atl": 0.185,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRMLW": {
+      "ath": 20.84,
+      "atl": 0.0399,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KCSH": {
+      "ath": 25.34,
+      "atl": 24.54,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFGD": {
+      "ath": 29.57,
+      "atl": 18.19,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KIM.PRL": {
+      "ath": 26.73,
+      "atl": 18.81,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KEMQ": {
+      "ath": 39.4,
+      "atl": 11.11,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRAQ": {
+      "ath": 10.44,
+      "atl": 9.92,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KITTW": {
+      "ath": 0.669,
+      "atl": 0.007,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KJUN": {
+      "ath": 28.4103,
+      "atl": 23.68,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "TINY": {
+      "ath": 65.41,
+      "atl": 23.42,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KCHV": {
+      "ath": 10.18,
+      "atl": 9.93,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFLG": {
+      "ath": 40.41,
+      "atl": 21.421,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KFFB": {
+      "ath": 8.69,
+      "atl": 1.96,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRCO": {
+      "ath": 57.31,
+      "atl": 21.8428,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "SNDA": {
+      "ath": 58.94,
+      "atl": 6,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFJKU": {
+      "ath": 80,
+      "atl": 7.6,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRDL": {
+      "ath": 4.96,
+      "atl": 0.45,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "GUT": {
+      "ath": 8.36,
+      "atl": 4.6,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRGO": {
+      "ath": 31.15,
+      "atl": 1.27,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KFEB": {
+      "ath": 28.99,
+      "atl": 21.55,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRESW": {
+      "ath": 2.75,
+      "atl": 0.05,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KCHVR": {
+      "ath": 0.36,
+      "atl": 0.18,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KBWR": {
+      "ath": 70.1399,
+      "atl": 37.492,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KEY.PRI": {
+      "ath": 31.21,
+      "atl": 15.63,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KDKRW": {
+      "ath": 2.74,
+      "atl": 0.82,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KDRN": {
+      "ath": 25.05,
+      "atl": 20.83,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRD.B": {
+      "ath": 13.51,
+      "atl": 5.05,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KJUL": {
+      "ath": 32.497,
+      "atl": 22.64,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "GRAF": {
+      "ath": 24.75,
+      "atl": 9.03,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRGOW": {
+      "ath": 0.9375,
+      "atl": 0.0275,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KJD": {
+      "ath": 28.34,
+      "atl": 18.27,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CREV": {
+      "ath": 197.99,
+      "atl": 1.475,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFOS": {
+      "ath": 37.28,
+      "atl": 25.04,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CANG": {
+      "ath": 19.6,
+      "atl": 0.92,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KDVD": {
+      "ath": 26.53,
+      "atl": 24.89,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRCG": {
+      "ath": 20.92,
+      "atl": 1.8815,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KITT": {
+      "ath": 13,
+      "atl": 0.08,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRD.A": {
+      "ath": 13.68,
+      "atl": 5.13,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KINS": {
+      "ath": 22.4,
+      "atl": 0.6924,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KELYB": {
+      "ath": 60,
+      "atl": 8.38,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KCAI": {
+      "ath": 40.84,
+      "atl": 23.76,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KKRS": {
+      "ath": 27.85,
+      "atl": 15.9899,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KOYN": {
+      "ath": 10.08,
+      "atl": 9.85,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPSA": {
+      "ath": 27.04,
+      "atl": 24.09,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "IAC": {
+      "ath": 266,
+      "atl": 29.56,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KOCT": {
+      "ath": 34.93,
+      "atl": 23.4,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KPRX": {
+      "ath": 10.39,
+      "atl": 0.1215,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPRJ": {
+      "ath": 27.005,
+      "atl": 24.22,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KNO": {
+      "ath": 53.4137,
+      "atl": 31.92,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KPHO": {
+      "ath": 26.03,
+      "atl": 23.54,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AETH": {
+      "ath": 59.4791,
+      "atl": 22.715,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KRNY": {
+      "ath": 13.89,
+      "atl": 5.275,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CAL": {
+      "ath": 44.51,
+      "atl": 9.54,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KPLT": {
+      "ath": 24.34,
+      "atl": 0.4001,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KLMT": {
+      "ath": 32.59,
+      "atl": 22.625,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KNCT": {
+      "ath": 144.79,
+      "atl": 68.1499,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KPDD": {
+      "ath": 30.62,
+      "atl": 9.97,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KPTI": {
+      "ath": 17.39,
+      "atl": 0.5074,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KTTA": {
+      "ath": 9.25,
+      "atl": 0.2627,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KTTAW": {
+      "ath": 1.59,
+      "atl": 0.0003,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KVACW": {
+      "ath": 0.1912,
+      "atl": 0.022,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KORE": {
+      "ath": 11.24,
+      "atl": 0.12,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CELUW": {
+      "ath": 2.4,
+      "atl": 0.004,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KVACU": {
+      "ath": 13.72,
+      "atl": 10.07,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KOYNW": {
+      "ath": 1.1499,
+      "atl": 0.2493,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KORP": {
+      "ath": 53.12,
+      "atl": 43.53,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KPRO": {
+      "ath": 31.35,
+      "atl": 24.785,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KLIP": {
+      "ath": 34.3099,
+      "atl": 10.65,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPSO": {
+      "ath": 27.2,
+      "atl": 24.89,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KMID": {
+      "ath": 26.33,
+      "atl": 20.88,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KURE": {
+      "ath": 47.69,
+      "atl": 12.91,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KPLTW": {
+      "ath": 5.87,
+      "atl": 0.0004,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CRAK": {
+      "ath": 41.49,
+      "atl": 24.17,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "QETAR": {
+      "ath": 2.4,
+      "atl": 1,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPSF": {
+      "ath": 26.6,
+      "atl": 23.43,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KRKR": {
+      "ath": 21.36,
+      "atl": 0.175,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KMAY": {
+      "ath": 28.66,
+      "atl": 24.7678,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPIX": {
+      "ath": 7.51,
+      "atl": 1.04,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KMAR": {
+      "ath": 29.4,
+      "atl": 22.73,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KLTO": {
+      "ath": 13.1,
+      "atl": 0.1135,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KREF.PRA": {
+      "ath": 27.89,
+      "atl": 15.7,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPSM": {
+      "ath": 28.7199,
+      "atl": 25,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KVAC": {
+      "ath": 12,
+      "atl": 10.14,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KLRS": {
+      "ath": 47,
+      "atl": 0.38,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KOOL": {
+      "ath": 13.08,
+      "atl": 5.14,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KTUP": {
+      "ath": 61,
+      "atl": 18.5,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFB": {
+      "ath": 15.58,
+      "atl": 8.95,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KROP": {
+      "ath": 33.0872,
+      "atl": 8.92,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KSTR": {
+      "ath": 27.8699,
+      "atl": 9.26,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KKRT": {
+      "ath": 26.17,
+      "atl": 24.92,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPOP": {
+      "ath": 78,
+      "atl": 0.2551,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPSJ": {
+      "ath": 26.98,
+      "atl": 23.9101,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KULR": {
+      "ath": 7.9399,
+      "atl": 0.1,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KNOW": {
+      "ath": 35.8282,
+      "atl": 8.21,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KTH": {
+      "ath": 34.5,
+      "atl": 27.4,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KOMP": {
+      "ath": 76.76,
+      "atl": 36.2301,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KTF": {
+      "ath": 12.58,
+      "atl": 7.4,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "ARQQW": {
+      "ath": 10.05,
+      "atl": 0.04,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPRY": {
+      "ath": 28.285,
+      "atl": 23.94,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KMPB": {
+      "ath": 25.44,
+      "atl": 16.62,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KOLD": {
+      "ath": 176.97,
+      "atl": 4.58,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KTN": {
+      "ath": 33.95,
+      "atl": 25.46,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KRMA": {
+      "ath": 44.99,
+      "atl": 25.04,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AES": {
+      "ath": 29.89,
+      "atl": 9.46,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AEXA": {
+      "ath": 11.91,
+      "atl": 10.49,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KOID": {
+      "ath": 34.33,
+      "atl": 24.8535,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPLB": {
+      "ath": 25.4,
+      "atl": 19.46,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KNRG": {
+      "ath": 26.31,
+      "atl": 25.05,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KRBN": {
+      "ath": 56.07,
+      "atl": 24.24,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPSP": {
+      "ath": 26.13,
+      "atl": 24.195,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KOKU": {
+      "ath": 122.4645,
+      "atl": 63.88,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KOYNU": {
+      "ath": 10.6,
+      "atl": 10,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPLS": {
+      "ath": 36.69,
+      "atl": 34.22,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KNRX": {
+      "ath": 4,
+      "atl": 1.25,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KMRK": {
+      "ath": 5.5,
+      "atl": 0.86,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPSN": {
+      "ath": 27.02,
+      "atl": 24.7001,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KRSP.U": {
+      "ath": 11.59,
+      "atl": 10.12,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KTCC": {
+      "ath": 9.48,
+      "atl": 2.2094,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KLXY": {
+      "ath": 27.675,
+      "atl": 20,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPSR": {
+      "ath": 25.29,
+      "atl": 6.06,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AFGB": {
+      "ath": 29.04,
+      "atl": 20.4775,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPRI": {
+      "ath": 72.37,
+      "atl": 11.86,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPII": {
+      "ath": 22.22,
+      "atl": 18.8743,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KORU": {
+      "ath": 272.1546,
+      "atl": 3.41,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KRSP": {
+      "ath": 10.7,
+      "atl": 10.21,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPRO": {
+      "ath": 27.3299,
+      "atl": 24.3116,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KRSP.WS": {
+      "ath": 1.1,
+      "atl": 0.71,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AEVAW": {
+      "ath": 1.215,
+      "atl": 0.04,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KNGZ": {
+      "ath": 38.55,
+      "atl": 24.8817,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KSCP": {
+      "ath": 28.5712,
+      "atl": 0.18,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPRA": {
+      "ath": 26.664,
+      "atl": 24.41,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KLMN": {
+      "ath": 28.5694,
+      "atl": 20.3557,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KMDA": {
+      "ath": 9.155,
+      "atl": 3.721,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KONG": {
+      "ath": 31.2189,
+      "atl": 21.7526,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KSEP": {
+      "ath": 28.9,
+      "atl": 22.6932,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KLTOW": {
+      "ath": 0.95,
+      "atl": 0.01,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KNOV": {
+      "ath": 29.6,
+      "atl": 22.4163,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KQQQ": {
+      "ath": 30.65,
+      "atl": 19.72,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KVLE": {
+      "ath": 28.25,
+      "atl": 19.49,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LEGR": {
+      "ath": 61.9,
+      "atl": 29.54,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCII": {
+      "ath": 163.33,
+      "atl": 72.31,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AERT": {
+      "ath": 11.4,
+      "atl": 0.46,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LANDP": {
+      "ath": 25.34,
+      "atl": 15.905,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "COUR": {
+      "ath": 62.5334,
+      "atl": 5.76,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCTD": {
+      "ath": 56.6,
+      "atl": 32.94,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPHY": {
+      "ath": 51.54,
+      "atl": 50.005,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCID": {
+      "ath": 64.86,
+      "atl": 1.93,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "L": {
+      "ath": 109.06,
+      "atl": 45.11,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AERTW": {
+      "ath": 0.76,
+      "atl": 0.01,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "COWG": {
+      "ath": 37.1651,
+      "atl": 19.275,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LABX": {
+      "ath": 50.73,
+      "atl": 10.58,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LAFA": {
+      "ath": 9.94,
+      "atl": 9.87,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LBAY": {
+      "ath": 30.18,
+      "atl": 20.2208,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LDP": {
+      "ath": 27.75,
+      "atl": 16.16,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPAG": {
+      "ath": 102.95,
+      "atl": 99.8043,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "BDBT": {
+      "ath": 25.88,
+      "atl": 24.97,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KYIV": {
+      "ath": 16.48,
+      "atl": 9.92,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCAP": {
+      "ath": 30.39,
+      "atl": 8.9445,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KXI": {
+      "ath": 67.63,
+      "atl": 52.79,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "STLA": {
+      "ath": 29.51,
+      "atl": 8.393,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CMDT": {
+      "ath": 36.47,
+      "atl": 24.07,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LBRDP": {
+      "ath": 29.44,
+      "atl": 20.9,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LDUR": {
+      "ath": 102.93,
+      "atl": 93.13,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LBGJ": {
+      "ath": 5.5,
+      "atl": 0.42,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "COTG": {
+      "ath": 14.9392,
+      "atl": 11.14,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LDRT": {
+      "ath": 26.15,
+      "atl": 24.8264,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LBRX": {
+      "ath": 23.15,
+      "atl": 13.36,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LANDO": {
+      "ath": 27.95,
+      "atl": 16.85,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCF": {
+      "ath": 42.968,
+      "atl": 22.429,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCR": {
+      "ath": 39.63,
+      "atl": 27.5008,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KWMWW": {
+      "ath": 0.397,
+      "atl": 0.02,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LEGT.U": {
+      "ath": 12.9,
+      "atl": 10.05,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LEAD": {
+      "ath": 80.7399,
+      "atl": 45.1263,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LASE": {
+      "ath": 19.8,
+      "atl": 0.67,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LBTYB": {
+      "ath": 38.89,
+      "atl": 9.15,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LEGT.WS": {
+      "ath": 1.165,
+      "atl": 0.1,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LBO": {
+      "ath": 35.33,
+      "atl": 25.19,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCOW": {
+      "ath": 25.55,
+      "atl": 19.9293,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LDRC": {
+      "ath": 26.61,
+      "atl": 24.701,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KXIN": {
+      "ath": 10.78,
+      "atl": 0.0636,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "EPR": {
+      "ath": 61.24,
+      "atl": 33.92,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LEE": {
+      "ath": 44.43,
+      "atl": 1.32,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LAFAU": {
+      "ath": 10.15,
+      "atl": 9.99,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LANV.WS": {
+      "ath": 0.45,
+      "atl": 0.0051,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LEDS": {
+      "ath": 31.44,
+      "atl": 0.9201,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KYIVW": {
+      "ath": 5.6737,
+      "atl": 0.19,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LATAW": {
+      "ath": 0.5,
+      "atl": 0.3,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LAPR": {
+      "ath": 25.29,
+      "atl": 24.062,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LDDR": {
+      "ath": 96.36,
+      "atl": 8.18,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KUST": {
+      "ath": 5.88,
+      "atl": 0.02,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "COWS": {
+      "ath": 34.53,
+      "atl": 23.0033,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPHC": {
+      "ath": 32.92,
+      "atl": 12.8,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "COYY": {
+      "ath": 27.17,
+      "atl": 7.54,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KZIA": {
+      "ath": 17.4,
+      "atl": 0.1866,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPHI": {
+      "ath": 2.5977,
+      "atl": 0.063,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LANDM": {
+      "ath": 27.18,
+      "atl": 22.57,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LATA": {
+      "ath": 10.2,
+      "atl": 9.92,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LANV": {
+      "ath": 22.81,
+      "atl": 0.9121,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AESR": {
+      "ath": 21.23,
+      "atl": 10.5385,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LEGT": {
+      "ath": 11.25,
+      "atl": 10,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "NTST": {
+      "ath": 26.925,
+      "atl": 13.42,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AERO": {
+      "ath": 23.05,
+      "atl": 16,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LDRX": {
+      "ath": 33.56,
+      "atl": 26.6709,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCCCR": {
+      "ath": 0.4785,
+      "atl": 0.18,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LDRI": {
+      "ath": 26.38,
+      "atl": 24.765,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KWT": {
+      "ath": 41.08,
+      "atl": 27.74,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LAR": {
+      "ath": 8.67,
+      "atl": 1.71,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPAC": {
+      "ath": 11.3,
+      "atl": 4.39,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KWIN": {
+      "ath": 25.46,
+      "atl": 24.87,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCFYW": {
+      "ath": 247.99,
+      "atl": 0.01,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LDSF": {
+      "ath": 20.55,
+      "atl": 17.7001,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LDEM": {
+      "ath": 68.18,
+      "atl": 38.7,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LB": {
+      "ath": 87.5968,
+      "atl": 18.75,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCDS": {
+      "ath": 66.56,
+      "atl": 47.6349,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LATAU": {
+      "ath": 10.6175,
+      "atl": 9.98,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCCC": {
+      "ath": 10.24,
+      "atl": 10,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CMCT": {
+      "ath": 17.2862,
+      "atl": 0.1112,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KWM": {
+      "ath": 8.4798,
+      "atl": 0.3835,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "AEON": {
+      "ath": 17.17,
+      "atl": 0.0675,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "COZX": {
+      "ath": 27.01,
+      "atl": 8.35,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LDRH": {
+      "ath": 36.98,
+      "atl": 23.83,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LDWY": {
+      "ath": 35.5,
+      "atl": 3.015,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCDL": {
+      "ath": 41.67,
+      "atl": 2.875,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LARK": {
+      "ath": 31.4997,
+      "atl": 16.49,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "KVHI": {
+      "ath": 15.29,
+      "atl": 4.17,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "COF": {
+      "ath": 259.635,
+      "atl": 83.93,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LAFAR": {
+      "ath": 0.17,
+      "atl": 0.1201,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "EFZ": {
+      "ath": 24.46,
+      "atl": 12.2208,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCTU": {
+      "ath": 75.5,
+      "atl": 39.1786,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LACG": {
+      "ath": 19.811,
+      "atl": 10.4634,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCFY": {
+      "ath": 16.79,
+      "atl": 0.203,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCLG": {
+      "ath": 65.9701,
+      "atl": 27.29,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LCCCU": {
+      "ath": 10.75,
+      "atl": 10.02,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CPAI": {
+      "ath": 44.67,
+      "atl": 25.1372,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LABD": {
+      "ath": 85.28,
+      "atl": 4.32,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LAES": {
+      "ath": 28.5,
+      "atl": 0.29,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "LABU": {
+      "ath": 186.245,
+      "atl": 2.4201,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "CORB": {
+      "ath": 30.24,
+      "atl": 29.82,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "stock"
+    },
+    "GC": {
+      "ath": 4635.0,
+      "atl": 1615.0999755859375,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "SI": {
+      "ath": 93.0,
+      "atl": 17.31999969482422,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "CL": {
+      "ath": 130.5,
+      "atl": 51.439998626708984,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "BZ": {
+      "ath": 137.0,
+      "atl": 54.4900016784668,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "NG": {
+      "ath": 10.027999877929688,
+      "atl": 1.4809999465942383,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "HG": {
+      "ath": 6.024499893188477,
+      "atl": 3.1500000953674316,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "PL": {
+      "ath": 2467.699951171875,
+      "atl": 804.0,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "PA": {
+      "ath": 3380.5,
+      "atl": 822.7999877929688,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "ZC": {
+      "ath": 827.0,
+      "atl": 360.5,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "ZW": {
+      "ath": 1425.25,
+      "atl": 492.25,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "ZS": {
+      "ath": 1784.0,
+      "atl": 936.25,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "KC": {
+      "ath": 440.8500061035156,
+      "atl": 120.19999694824219,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "CT": {
+      "ath": 158.02000427246094,
+      "atl": 60.790000915527344,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "SB": {
+      "ath": 28.139999389648438,
+      "atl": 14.039999961853027,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "commodity"
+    },
+    "EURUSD": {
+      "ath": 1.2267003059387207,
+      "atl": 0.954016387462616,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "forex"
+    },
+    "GBPUSD": {
+      "ath": 1.4247246980667114,
+      "atl": 1.0379042625427246,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "forex"
+    },
+    "USDJPY": {
+      "ath": 161.94200134277344,
+      "atl": 103.32599639892578,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "forex"
+    },
+    "USDCHF": {
+      "ath": 1.0147299766540527,
+      "atl": 0.7857000231742859,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "forex"
+    },
+    "AUDUSD": {
+      "ath": 0.8006899356842041,
+      "atl": 0.5923082828521729,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "forex"
+    },
+    "USDCAD": {
+      "ath": 1.479099988937378,
+      "atl": 1.2007999420166016,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "forex"
+    },
+    "NZDUSD": {
+      "ath": 0.7465416789054871,
+      "atl": 0.549070417881012,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "forex"
+    },
+    "EURGBP": {
+      "ath": 0.9235799908638,
+      "atl": 0.8034999966621399,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "forex"
+    },
+    "EURJPY": {
+      "ath": 185.5590057373047,
+      "atl": 124.40899658203125,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "forex"
+    },
+    "GBPJPY": {
+      "ath": 214.28500366210938,
+      "atl": 140.35400390625,
+      "ath_date": null,
+      "atl_date": null,
+      "asset_class": "forex"
+    }
+  }
+}
