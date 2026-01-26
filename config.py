@@ -47,9 +47,6 @@ LIQUIDITY_HIGH_THRESHOLD = 10_000_000
 LIQUIDITY_MEDIUM_THRESHOLD = 1_000_000
 LIQUIDITY_LOW_THRESHOLD = 250_000
 
-# Lower threshold for crypto (Binance.US has less volume than global Binance)
-CRYPTO_LIQUIDITY_LOW_THRESHOLD = 1_000  # $1K minimum for crypto
-
 # ─────────────────────────────────────────────────────────────────
 # ASSET SETTINGS
 # ─────────────────────────────────────────────────────────────────
